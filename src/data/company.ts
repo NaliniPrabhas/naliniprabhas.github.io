@@ -71,10 +71,11 @@ export const company = {
 
   contact: {
     // PLACEHOLDER — replace with the real business inbox.
-    email: 'contact@nalinandprabhas.example',
-    // PLACEHOLDER — replace with the real business number.
-    phoneDisplay: '+91 XXXXX XXXXX',
-    phoneHref: '+91XXXXXXXXXX',
+    email: 'roy.aparna93@gmail.com',
+    phoneDisplay: '+91 6026062952',
+    phoneHref: '+916026062952',
+    alternatePhoneDisplay: '+91 9859240156',
+    alternatePhoneHref: '+919859240156',
   },
 
   /** PLACEHOLDER registration numbers — formats shown, values not real. */

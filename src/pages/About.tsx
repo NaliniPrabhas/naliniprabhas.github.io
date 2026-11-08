@@ -137,12 +137,18 @@ export default function About() {
                   <dt className="text-xs font-semibold tracking-[0.14em] text-gray-muted uppercase">
                     Phone
                   </dt>
-                  <dd className="mt-2">
+                  <dd className="mt-2 space-y-2">
                     <a
                       href={`tel:${contact.phoneHref}`}
-                      className="font-body text-ink hover:text-navy"
+                      className="block font-body text-ink hover:text-navy"
                     >
-                      {contact.phoneDisplay}
+                      Primary: {contact.phoneDisplay}
+                    </a>
+                    <a
+                      href={`tel:${contact.alternatePhoneHref}`}
+                      className="block font-body text-ink hover:text-navy"
+                    >
+                      Alternate: {contact.alternatePhoneDisplay}
                     </a>
                   </dd>
                 </div>

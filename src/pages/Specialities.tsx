@@ -53,17 +53,9 @@ export default function Specialities() {
     <>
       <PageBanner
         variant="brand"
-        title={isCategory(category) ? category : 'Specialities'}
+        title="Specialities"
         subtitle="Bamboo, leather, Bhut Jolokia and areca-leaf disposables — the four things we know best."
-        crumbs={
-          isCategory(category)
-            ? [
-                { label: 'Home', to: '/' },
-                { label: 'Specialities', to: '/specialities' },
-                { label: category },
-              ]
-            : [{ label: 'Home', to: '/' }, { label: 'Specialities' }]
-        }
+        crumbs={[{ label: 'Home', to: '/' }, { label: 'Specialities' }]}
       />
 
       <div className="container-page grid gap-10 py-12 lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12 lg:py-16">

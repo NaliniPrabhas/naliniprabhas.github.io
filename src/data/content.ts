@@ -41,34 +41,34 @@ export const categories: { title: ProductCategory; image: string; to: string }[]
 
 export const faqs = [
   {
-    question: 'What services does the studio offer?',
+    question: 'Do you offer samples before I place an order?',
     answer:
-      'End-to-end product design: discovery workshops, user flows, wireframes, high-fidelity UI, and a handoff package your engineers can build from directly.',
+      'Sample availability depends on the product and supplier. Contact us with the item you are interested in, and we can confirm availability, cost, and delivery options.',
   },
   {
-    question: 'How often will results be reported?',
+    question: 'Can you support bulk or private label orders?',
     answer:
-      'You get a written progress note roughly once a week, plus a live walkthrough at the end of each milestone so nothing is a surprise.',
+      'We can discuss bulk supply and private-label options for selected products. Share the product, specifications, quantity, and target market so we can confirm what is possible.',
   },
   {
-    question: 'What will be delivered, and when?',
+    question: 'What are your minimum order quantities and lead times?',
     answer:
-      'Flows and wireframes first, then visual design, then the build. A typical engagement runs about a month for design plus development time.',
+      'Minimum quantities and lead times vary by product, supplier, and order requirements. We will confirm them with you before you place an order.',
   },
   {
-    question: 'Can we work together without a business plan?',
+    question: 'Can you help with packaging and shipping?',
     answer:
-      'Yes. If the plan is still forming we start with a short discovery phase to pin down the audience and the one problem worth solving first.',
+      'We can discuss packaging and shipping requirements for your order. Available options, costs, and timelines depend on the product, quantity, and destination.',
   },
   {
-    question: 'Why choose a design studio over a full-service agency?',
+    question: 'How do you ensure product quality and consistency?',
     answer:
-      'You work directly with the people doing the work. Fewer handoffs, faster decisions, and no account layer between you and the designers.',
+      'We work closely with artisans, manufacturers, cooperatives, and producer groups, and discuss product specifications and quality expectations before an order is confirmed.',
   },
   {
-    question: 'How quickly do results appear?',
+    question: 'How do you provide transparency throughout the order fulfillment?',
     answer:
-      'Early signal usually shows up within the first week or so of launch, once there is enough traffic to read the numbers honestly.',
+      'We aim to keep you informed about the agreed product details, order requirements, and progress as your order is fulfilled. We will discuss the updates you can expect when confirming your order.',
   },
 ]
 
