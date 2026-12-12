@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Route, Routes, useLocation } from 'react-router-dom'
 import Footer from './components/Footer'
 import Navbar from './components/Navbar'
+import Seo from './components/Seo'
 import About from './pages/About'
 import Catalog from './pages/Catalog'
 import Home from './pages/Home'
@@ -37,6 +38,7 @@ export default function App() {
   return (
     <div className="flex min-h-screen flex-col">
       <ScrollManager />
+      <Seo />
       <Navbar />
 
       <main className="flex-1">

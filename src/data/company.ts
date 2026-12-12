@@ -43,8 +43,8 @@ export const company = {
 
   focusAreas: [
     {
-      title: 'Bamboo Products',
-      body: 'Northeast India possesses some of the world’s richest bamboo resources. We work with artisans and production partners to offer furniture, home décor, storage solutions, lighting products, handicrafts, and sustainable lifestyle products that showcase the versatility and beauty of bamboo.',
+      title: 'Bamboo and Cane Products',
+      body: 'Northeast India possesses some of the world’s richest bamboo resources and a strong tradition of cane craft. We work with artisans and production partners to offer cane and bamboo furniture, home décor, storage solutions, lighting products, handicrafts, and sustainable lifestyle products.',
     },
     {
       title: 'Sustainable Disposable Products',
