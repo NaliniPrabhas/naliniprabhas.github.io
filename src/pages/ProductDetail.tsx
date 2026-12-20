@@ -123,7 +123,9 @@ export default function ProductDetail() {
 
             {/* Price lives here rather than on the listing cards. */}
             <p className="mt-6 text-3xl font-bold text-navy">
-              ${product.productPrice}
+              {product.productPrice === null
+                ? product.productPriceLabel ?? 'Price on request'
+                : `$${product.productPrice}`}
             </p>
 
             <p className="mt-5 font-body leading-relaxed text-gray-body">

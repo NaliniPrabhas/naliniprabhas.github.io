@@ -54,7 +54,7 @@ export default function Specialities() {
       <PageBanner
         variant="brand"
         title="Specialities"
-        subtitle="Bamboo, leather, Bhut Jolokia and areca-leaf disposables — the four things we know best."
+        subtitle="Handwoven cane and bamboo, leather, Bhut Jolokia and areca-leaf disposables from Northeast India."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Specialities' }]}
       />
 

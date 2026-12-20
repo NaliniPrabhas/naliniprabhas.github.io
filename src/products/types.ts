@@ -9,7 +9,10 @@ export type Product = {
   /** Short rundown shown on the listing card and under the title. */
   productDescription: string
   productSpecification: string
-  productPrice: number
+  /** Null when the supplier quotes this item on request. */
+  productPrice: number | null
+  /** Optional callout shown when there is no fixed price. */
+  productPriceLabel?: string
   /** In-depth explanation, shown in the Details tab. */
   productDetails: string
   /** Resolved image URLs; first entry is used as the card thumbnail. */
@@ -21,7 +24,7 @@ export type Product = {
 
 /** Filter order on the catalog follows this array. */
 export const productCategories = [
-  'Bamboo Products',
+  'Bamboo and Cane Products',
   'Leather Products',
   'Bhut Jolokia',
   'Disposable Products',

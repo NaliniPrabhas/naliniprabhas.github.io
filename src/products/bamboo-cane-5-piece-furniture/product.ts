@@ -6,7 +6,7 @@ import image02 from './bamboo-cane-furniture-02.jpg'
 const bambooCaneFurnitureSet: Product = {
   productId: 'bamboo-cane-5-piece-furniture',
   productName: 'Bamboo Cane 5 Piece Furniture Set',
-  productCategory: 'Bamboo Products',
+  productCategory: 'Bamboo and Cane Products',
   productDescription:
     'A handmade bamboo five piece furniture set containing two single chairs, one big sofa and a center table.',
   productSpecification:

@@ -12,11 +12,17 @@ export const sortOptions: { value: SortKey; label: string }[] = [
 export function sortProducts(list: Product[], sort: SortKey): Product[] {
   const sorted = [...list]
 
+  const comparePrices = (a: Product, b: Product, direction: 1 | -1) => {
+    if (a.productPrice === null) return b.productPrice === null ? 0 : 1
+    if (b.productPrice === null) return -1
+    return (a.productPrice - b.productPrice) * direction
+  }
+
   switch (sort) {
     case 'price-asc':
-      return sorted.sort((a, b) => a.productPrice - b.productPrice)
+      return sorted.sort((a, b) => comparePrices(a, b, 1))
     case 'price-desc':
-      return sorted.sort((a, b) => b.productPrice - a.productPrice)
+      return sorted.sort((a, b) => comparePrices(a, b, -1))
     default:
       return sorted.sort((a, b) => a.productName.localeCompare(b.productName))
   }

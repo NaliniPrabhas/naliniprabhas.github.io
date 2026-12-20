@@ -1,22 +1,18 @@
 import type { Product } from '../types'
-// PLACEHOLDER photographs — swap these files for real product shots.
 import image01 from './areca-leaf-plates-01.jpg'
-import image02 from './areca-leaf-plates-02.jpg'
 
-const arecaLeafPlates: Product = {
+const roundArecaLeafPlate: Product = {
   productId: 'areca-leaf-plates',
-  productName: 'Areca Leaf Disposable Plates',
+  productName: 'Round Areca Leaf Plate',
   productCategory: 'Disposable Products',
   productDescription:
-    'Heat-pressed areca palm leaf plates — no coating, no adhesive, composting in eight weeks.',
+    'A biodegradable round plate made from naturally shed areca leaf sheaths. Ideal for serving meals at restaurants, resorts, food stalls and catered events.',
   productSpecification:
-    'Single-material fallen areca palm leaf, heat-pressed at 180 °C. Round, 25 cm diameter, 4-compartment option available. Microwave and oven safe to 200 °C. Holds liquid for 4+ hours. Cartons of 100.',
-  productPrice: 28,
+    'Product code: NP-AL-003. Material: Areca leaf. Customisation: On enquiry. Minimum order quantity: On request. Price: On request.',
+  productPrice: null,
   productDetails:
-    'Nothing is felled to make these plates. Areca palms shed their fronds naturally; the leaves are gathered, washed in water alone, sun-dried, then pressed into shape with heat and pressure. No binder, wax, plastic film or bleach is involved at any stage, which is what lets the plate compost in roughly eight weeks and what makes it safe against hot and oily food. Each plate carries its own grain and shade, so a carton will not look uniform. Sold by the carton of 100 with custom sizes available at volume, and we can supply the compostability certification catering and events buyers usually need.',
-  productImages: [image01, image02],
-  productSizes: ['20 cm', '25 cm', '30 cm'],
-  productWeights: ['Carton of 100 — 3.2 kg'],
+    'A biodegradable round plate made from naturally shed areca leaf sheaths. Designed for serving meals at restaurants, resorts, food stalls and catered events. Customisation is available on enquiry.',
+  productImages: [image01],
 }
 
-export default arecaLeafPlates
+export default roundArecaLeafPlate
