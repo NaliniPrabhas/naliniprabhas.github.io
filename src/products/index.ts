@@ -11,7 +11,6 @@ import squareArecaLeafPlate from './square-areca-leaf-plate/product'
 import roundArecaLeafPlate from './areca-leaf-plates/product'
 import boatShapedBasket from './boat-shaped-basket/product'
 import bhutJolokiaChilliPaste from './bhut-jolokia-chilli-paste/product'
-import leatherWeekenderBag from './leather-weekender-bag/product'
 import ovalBasketWithLoopHandles from './oval-basket-with-loop-handles/product'
 import utilityBasket from './utility-basket/product'
 import graduatedHandledBasketSet from './graduated-handled-basket-set/product'
@@ -49,7 +48,7 @@ export const productsByCategory: Record<ProductCategory, Product[]> = {
     rectangularWovenTissueBoxCover,
     openWeaveConicalLampshade,
   ],
-  'Leather Products': [leatherWeekenderBag],
+  'Leather Products': [],
   'Bhut Jolokia': [bhutJolokiaChilliPaste],
   'Disposable Products': [arecaLeafBowl, squareArecaLeafPlate, roundArecaLeafPlate],
 }

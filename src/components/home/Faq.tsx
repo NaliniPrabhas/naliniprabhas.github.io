@@ -12,10 +12,6 @@ export default function Faq() {
           <h2 className="text-3xl font-bold sm:text-4xl">
             Quick Questions to ask
           </h2>
-          <p className="mt-5 font-body leading-relaxed text-gray-body">
-            The things people ask us most often, answered plainly. If yours
-            isn&apos;t here, reach out and a human will get back to you.
-          </p>
         </Reveal>
 
         <div className="divide-y divide-line border-y border-line">

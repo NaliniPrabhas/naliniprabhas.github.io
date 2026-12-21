@@ -15,7 +15,6 @@ export const popularPickProductIds = [
   'boat-shaped-basket',
   'round-woven-coaster-set',
   'areca-leaf-bowl',
-  'leather-weekender-bag',
   'bhut-jolokia-chilli-paste',
   'woven-cane-carry-purse',
 ]
