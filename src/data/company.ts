@@ -71,7 +71,7 @@ export const company = {
 
   contact: {
     // PLACEHOLDER — replace with the real business inbox.
-    email: 'roy.aparna93@gmail.com',
+    email: 'naliniandprabhas@gmail.com',
     phoneDisplay: '+91 6026062952',
     phoneHref: '+916026062952',
     alternatePhoneDisplay: '+91 9859240156',
